@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFEREZ-Employee Reg Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-bg-banner"></div>
+
+    <div class="form-wrapper">
+        <form action="" method="GET" class="modern-card">
+            
+            <div class="form-header">
+                <h1>EMPLOYEE REGISTRATION FORM</h1>
+                <p>Complete the details below to submit your application.</p>
+            </div>
+
+            <div class="form-body">
+                
+                <div class="section-header first-section">Applicant Identity & Contact Details</div>
+                
+                <div class="input-group">
+                    <label>Full Name <span class="req">*</span></label>
+                    <div class="row">
+                        <input type="text" name="fname" placeholder="First Name" required>
+                        <input type="text" name="lname" placeholder="Last Name" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group" style="flex:1;">
+                        <label>Date of Birth <span class="req">*</span></label>
+                        <input type="date" name="dob" required>
+                    </div>
+                    <div class="input-group" style="flex:1;">
+                        <label>Email <span class="req">*</span></label>
+                        <input type="email" name="email" placeholder="ex: myname@gmail.com" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Phone Number <span class="req">*</span></label>
+                    <input type="tel" name="phone" placeholder="(000) 000-0000" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Address <span class="req">*</span></label>
+                    <input type="text" name="addr" placeholder="Street Address" class="margin-b" required>
+                    <div class="row margin-b">
+                        <input type="text" name="city" placeholder="City" required>
+                        <input type="text" name="state" placeholder="State / Province" required>
+                    </div>
+                    <input type="text" name="zip" placeholder="Postal / Zip Code" required>
+                </div>
+
+                <div class="section-header">Position & Employment Preferences</div>
+                
+                <div class="input-group">
+                    <label>Applying Position <span class="req">*</span></label>
+                    <input type="text" name="job" placeholder="e.g. Software Engineer" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Type of Work <span class="req">*</span></label>
+                    <div class="radio-group">
+                        <label class="radio-item"><input type="radio" name="work" value="full" required> Full-time</label>
+                        <label class="radio-item"><input type="radio" name="work" value="part"> Part-time</label>
+                    </div>
+                </div>
+
+                <div class="section-header">Supporting Documents</div>
+                <div class="input-group">
+                    <label class="upload-label">Please Upload Resume <span class="req">*</span></label>
+                    <div class="file-drop-area">
+                        <input type="file" name="resume" required>
+                        <div class="drop-instructions">
+                            <span class="browse-text">Browse Files</span>
+                            <span class="drag-text">Drag and drop files here</span>
+                        </div>
+                    </div>
+                </div>
+
+                <label class="cover-letter-label">COVER LETTER/ADDITIONAL INFORMATION</label>
+                <textarea name="notes" rows="4" placeholder="Tell us more about yourself..."></textarea>
+
+                <div class="section-header">Voluntary Demographic Information</div>
+                
+                <div class="row">
+                    <div class="input-group" style="flex:1;">
+                        <label>Veteran Status <span class="req">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-item"><input type="radio" name="vet" value="y" required> Yes</label>
+                            <label class="radio-item"><input type="radio" name="vet" value="n"> No</label>
+                        </div>
+                    </div>
+                    <div class="input-group" style="flex:1;">
+                        <label>Gender <span class="req">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-item"><input type="radio" name="gen" value="m" required> Male</label>
+                            <label class="radio-item"><input type="radio" name="gen" value="f"> Female</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Disabilities <span class="req">*</span></label>
+                    <div class="radio-group">
+                        <label class="radio-item"><input type="radio" name="dis" value="y" required> Yes, I have a disability</label>
+                        <label class="radio-item"><input type="radio" name="dis" value="n"> No, I do not have a disability</label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Race <span class="req">*</span></label>
+                    <select name="race" required>
+                        <option value="">Please Select</option>
+                        <option value="asian">Asian</option>
+                        <option value="black">Black or African American</option>
+                        <option value="hispanic">Hispanic or Latino</option>
+                        <option value="white">White</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Application</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
